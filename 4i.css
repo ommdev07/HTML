@@ -1,0 +1,21 @@
+  .stretch-button{
+    background-color:green;
+    color: white;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    transition:opacity 0.15s, color 0.15s, background-color 0.15s, padding 0.15s, font-size 0.15s;
+  }
+
+  .stretch-button:hover{
+    background-color:green;
+    color: white;
+    padding: 30px;
+    padding-left: 60px;
+    padding-right: 60px;
+    font-size: 30px;
+  }
+
+  .stretch-button:active{
+    opacity: 0.8;
+  }
