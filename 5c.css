@@ -1,0 +1,30 @@
+.font-style{
+    font-family: Verdana;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 0px;
+    width: 280px;
+  }
+
+  .pro-style{
+    font-family: Verdana;
+    color: rgb(96, 96, 96);
+    margin-top: 3px;
+  }
+
+  .skill{
+    font-family: Verdana;
+    color: black;
+    width: 280px;
+  }
+
+  .button{
+    background-color: green;
+    color: white;
+    border:none;
+    padding: 10px;
+    padding-right: 17px;
+    padding-left: 17px;
+    border-radius: 6px;
+    font-size: 15px;;
+  }
