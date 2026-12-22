@@ -1,0 +1,22 @@
+p{
+    font-family: arial;
+  }
+
+  .first-style{
+    font-weight: bold;
+    margin-bottom: 0px;
+  }
+
+  .sec-style{
+    color: rgb(96, 96, 96);
+    font-weight: 100;
+  }
+
+  .discription{
+    width: 500px;
+    margin-top: 5px;
+  }
+
+  .chp{
+    color: rgb(0, 166, 255);
+  }
