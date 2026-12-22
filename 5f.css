@@ -1,0 +1,28 @@
+ P{
+    font-family: arial;
+  }
+
+  .price-style{
+    font-size: 30px;
+    margin-bottom: 0px;
+  }
+
+  .usd{
+    font-size: 15px;
+    color: rgb(96, 96, 96);
+  }
+
+  .today{
+    color: green;
+    margin-top: 5px;
+    margin-bottom: 0px;
+  }
+
+  .hours{
+    color: rgb(96, 96, 96);
+    margin-top: 5px;
+  }
+
+  .loss{
+    color:rgb(206, 20, 20);
+  }
