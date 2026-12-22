@@ -1,0 +1,146 @@
+.request-button{
+    background-color: black;
+    color: white;
+    border: none;
+    height: 35px;
+    width: 120px;
+    margin-bottom: 40px;
+    transition: opacity 0.15s, color 0.15s, background-color 0.15s, border 0.15s;
+  }
+
+  .request-button:hover{
+    opacity: 0.8;
+  }
+
+  .request-button:active{
+    background-color: rgb(186, 180, 180);
+    color: black;
+    border: 2px solid black;
+  }
+
+  .cart-button{
+    background-color: rgb(255, 216, 20);
+    color: black;
+    border: none;
+    height: 30px;
+    width: 150px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    transition: opacity 0.15s, color 0.15s, background-color 0.15s, border 0.15s;
+  }
+
+  .cart-button:hover{
+    opacity: 0.8;
+  }
+
+  .cart-button:active{
+    background-color: rgb(186, 180, 180);
+    color: rgb(255, 216, 20);
+    border: 2px solid rgb(255, 216, 20);
+  }
+
+  .signup-button{
+    background-color: rgb(46, 164, 79);
+    color: white;
+    border: none;
+    height: 30px;
+    width: 85px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    transition: opacity 0.15s, color 0.15s, background-color 0.15s, border 0.15s;
+  }
+
+  .signup-button:hover{
+    opacity: 0.8;
+  }
+
+  .signup-button:active{
+    background-color: rgb(186, 180, 180);
+    color: rgb(46, 164, 79);
+    border: 2px solid rgb(46, 164, 79);
+  }
+
+  .bootstrap-button{
+    background-color: rgb(121, 82, 179);
+    color: white;
+    border: none;
+    height: 35px;
+    width: 105px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-right: 10px;
+    transition: opacity 0.15s, color 0.15s, background-color 0.15s, border 0.15s;
+  }
+
+  .bootstrap-button:hover{
+    opacity: 0.8;
+  }
+
+  .bootstrap-button:active{
+    background-color: rgb(186, 180, 180);
+    color: rgb(121, 82, 179);
+    border: 2px solid rgb(121, 82, 179);
+  }
+
+  .download-button{
+    background-color: rgb(255, 255, 255);
+    color: rgb(121, 82, 179);
+    border: 2px solid rgb(121, 82, 179);
+    height: 35px;
+    width: 105px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    transition: background-color 0.15s, color 0.15s;
+  }
+
+  .download-button:hover{
+    background-color: rgb(121, 82, 179);
+    color: white;
+  }
+
+  .download-button:active{
+    opacity: 0.6;
+  }
+
+.linkedin-button{
+  background-color: rgb(10, 102, 194);
+  color: white;
+  border: none;
+  height: 35px;
+  width: 220px;
+  border-radius: 16px;
+  font-weight: bold;
+  margin-right: 20px;
+  transition: opacity 0.15s, color 0.15s, background-color 0.15s, border 0.15s;
+}
+
+.linkedin-button:hover{
+  opacity: 0.8;
+}
+
+.linkedin-button:active{
+  background-color: rgb(186, 180, 180);
+  color: rgb(10, 102, 194);
+  border: 2px solid rgb(10, 102, 194);
+}
+
+.save-button{
+  background-color: rgb(255, 255, 255);
+  color: rgb(10, 102, 194);
+  border: 2px solid rgb(10, 102, 194);
+  height: 35px;
+  width: 85px;
+  border-radius: 16px;
+  font-weight: bold;
+  transition: opacity 0.15s, color 0.15s, background-color 0.15s, border 0.15s;
+}
+
+.save-button:hover{
+  background-color: rgb(10, 102, 194);
+  color: white;
+}
+.save-button:active{
+  opacity: 0.6;
+}
