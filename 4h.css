@@ -1,0 +1,33 @@
+.back-button{
+    padding : 10px;
+  }
+
+  .next-button{
+    padding : 10px;
+  }
+
+  .one-button{
+    color:rgb(28, 7, 144);
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .two-button{
+    color:rgb(28, 7, 144);
+    margin-right: 10px;
+  }
+
+  .three-button{
+    color:rgb(28, 7, 144);
+    margin-right: 10px;
+  }
+
+  .four-button{
+    color:rgb(28, 7, 144);
+    margin-right: 10px;
+  }
+
+  .five-button{
+    color:rgb(28, 7, 144);
+    margin-right: 10px;
+  }
