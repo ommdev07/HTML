@@ -1,0 +1,33 @@
+.shadow-button{
+    background-color:green;
+    color: white;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: none;
+    box-shadow: 5px 5px 3px rgba(0, 0, 0, 0.30);
+    text-align: center;
+    font-size: 30px;
+    transition:opacity 0.15s, color 0.15s, background-color 0.15s, padding 0.15s, font-size 0.15s, box-shadow 0.15s;
+
+  }
+
+  .shadow-button:hover{
+    opacity: 0.8;
+    transition:opacity 0.15s;
+  }
+
+  .shadow-button:active{
+    background-color:green;
+    color: white;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: none;
+    box-shadow: 5px 5px 3px rgba(0, 0, 0, 0);
+    text-align: center;
+    font-size: 30px;
+    margin-top: 5px;
+    margin-left: 5px;
+    transition:opacity 0.15s, color 0.15s, background-color 0.15s, padding 0.15s, font-size 0.15s, box-shadow 0.15s;
+  }
