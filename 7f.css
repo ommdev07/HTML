@@ -1,0 +1,39 @@
+body{
+        .mail-style{
+        font-family: arial;
+        margin-top: 0px;
+        color: rgb(96,96,96);
+        margin-bottom: 0px;
+        outline: none;
+      }
+
+      .text-box{
+        margin-top: 5px;
+        border: 1px solid #000000;
+        border-radius: 3px;
+        border-width: 2px;
+        padding: 8px;
+        padding-right: 230px;
+        outline: none;
+        box-shadow: none;
+        appearance: none;
+      }
+
+      .discription{
+        font-family: arial;
+        color: rgb(96,96,96);
+      }
+
+      .join-button{
+        background-color: rgb(0, 95, 204);
+        border: none;
+        color: white;
+        font-size: 25px;
+        padding: 10px;
+        padding-bottom: 15px;
+        padding-top: 15px;
+        padding-left: 130px;
+        padding-right: 130px;
+        border-radius: 30px;
+      }
+}
